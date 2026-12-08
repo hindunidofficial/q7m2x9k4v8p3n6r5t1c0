@@ -2,6 +2,27 @@
   "version": 1,
   "forms": [
     {
+      "id": "remedial-uts-bahasa-indonesia-pai-1b",
+      "title": "Remedial UTS Bahasa Indonesia PAI 1B",
+      "url": "https://forms.gle/MQwbMWour1zhWgnH7",
+      "crop": 120,
+      "active": true
+    },
+    {
+      "id": "remedial-uts-bahasa-indonesia-pai-1d",
+      "title": "Remedial UTS Bahasa Indonesia PAI 1D",
+      "url": "https://forms.gle/ub9QdEpqJoGnR5oR7",
+      "crop": 120,
+      "active": true
+    },
+    {
+      "id": "remedial-uts-bahasa-indonesia-pai-1e",
+      "title": "Remedial UTS Bahasa Indonesia PAI 1E",
+      "url": "https://forms.gle/7yrNPMgwygfsGne27",
+      "crop": 120,
+      "active": true
+    },
+    {
       "id": "remedial-uts-bahasa-indonesia-piaud-1b",
       "title": "Remedial UTS Bahasa Indonesia PIAUD 1B",
       "url": "https://forms.gle/n5pCZWApVyaC1gPc6",
