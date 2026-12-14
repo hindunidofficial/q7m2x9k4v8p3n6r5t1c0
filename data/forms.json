@@ -35,6 +35,20 @@
       "url": "https://forms.gle/mbUnX93Q52z7Bq7X9",
       "crop": 120,
       "active": true
+    },
+    {
+      "id": "uas-bahasa-indonesia-piaud-1d",
+      "title": "UAS Bahasa Indonesia PIAUD 1D",
+      "url": "https://forms.gle/fCLffT1QJYXRKy1B7",
+      "crop": 120,
+      "active": true
+    },
+    {
+      "id": "uas-bahasa-indonesia-piaud-1b",
+      "title": "UAS Bahasa Indonesia PIAUD 1B",
+      "url": "https://forms.gle/a3srnstVg8iEQRi5A",
+      "crop": 120,
+      "active": true
     }
   ]
 }
