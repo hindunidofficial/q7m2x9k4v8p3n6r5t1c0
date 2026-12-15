@@ -63,6 +63,27 @@
       "url": "https://forms.gle/WVKKRQwKVtDw7vdZ9",
       "crop": 120,
       "active": true
+    },
+    {
+      "id": "uas-bahasa-indonesia-pai-1b",
+      "title": "UAS Bahasa Indonesia PAI 1B",
+      "url": "https://forms.gle/Xz1nKXtZh2rGkd5D6",
+      "crop": 120,
+      "active": true
+    },
+    {
+      "id": "uas-bahasa-indonesia-pai-1d",
+      "title": "UAS Bahasa Indonesia PAI 1D",
+      "url": "https://forms.gle/dBtbLbziHFJVU5H79",
+      "crop": 120,
+      "active": true
+    },
+    {
+      "id": "uas-bahasa-indonesia-pai-1e",
+      "title": "UAS Bahasa Indonesia PAI 1E",
+      "url": "https://forms.gle/BmYQeBrHCESRj4VZ9",
+      "crop": 120,
+      "active": true
     }
   ]
 }
