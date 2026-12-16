@@ -84,6 +84,20 @@
       "url": "https://forms.gle/BmYQeBrHCESRj4VZ9",
       "crop": 120,
       "active": true
+    },
+    {
+      "id": "uas-kurpem-bhs-dan-sastra-indonesia-3d",
+      "title": "UAS KurPem Bhs dan Sastra Indonesia 3D",
+      "url": "https://forms.gle/NxRaQRReb7S6zqNu9",
+      "crop": 120,
+      "active": true
+    },
+    {
+      "id": "uas-kurpem-bhs-dan-sastra-indonesia-3c",
+      "title": "UAS KurPem Bhs dan Sastra Indonesia 3C",
+      "url": "https://forms.gle/gzGv5u112RRMLYRJ7",
+      "crop": 120,
+      "active": true
     }
   ]
 }
