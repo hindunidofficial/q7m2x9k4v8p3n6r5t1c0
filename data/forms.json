@@ -98,6 +98,20 @@
       "url": "https://forms.gle/gzGv5u112RRMLYRJ7",
       "crop": 120,
       "active": true
+    },
+    {
+      "id": "uas-micro-teaching-pbsi-7c1",
+      "title": "UAS Micro Teaching PBSI 7C1",
+      "url": "https://forms.gle/3XSdjgJmNWRzHEiD7",
+      "crop": 120,
+      "active": true
+    },
+    {
+      "id": "uas-micro-teaching-pbsi-7c2",
+      "title": "UAS Micro Teaching PBSI 7C2",
+      "url": "https://forms.gle/1gAnAMZ4cf4j9KsLA",
+      "crop": 120,
+      "active": true
     }
   ]
 }
